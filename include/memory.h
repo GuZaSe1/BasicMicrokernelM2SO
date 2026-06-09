@@ -4,10 +4,10 @@
 /* Inicializa o heap */
 void memory_init(void);
 
-/* Alocação simples */
+/* Aloca memória usando Free List Allocator com política First Fit */
 void *kmalloc(uint64_t size);
 
-/* Liberação (opcional — não reutiliza ainda) */
+/* Libera memória e permite reutilização por meio da lista livre */
 void kfree(void *ptr);
 
 /* Informações */

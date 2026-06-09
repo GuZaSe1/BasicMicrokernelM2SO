@@ -92,7 +92,7 @@ void *kmalloc(uint64_t size)
     return 0;
 }
 
-/*   Free mínimo   */
+/* Liberação de memória com coalescência */
 
 void kfree(void *ptr)
 {

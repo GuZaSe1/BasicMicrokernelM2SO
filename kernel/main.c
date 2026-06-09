@@ -23,6 +23,7 @@ void task1()
             if (!task_finished)
             {
                 task_finished = 1;
+                uart_print("\n=== Fim do teste das tasks ===\n");
                 uart_print("Task 1 e Task 2 foram executadas pelo scheduler.\n");
             }
 
@@ -55,10 +56,12 @@ void task2()
             if (!task_finished)
             {
                 task_finished = 1;
+                uart_print("\n=== Fim do teste das tasks ===\n");
                 uart_print("Task 1 e Task 2 foram executadas pelo scheduler.\n");
             }
 
-            while (1);
+            while (1)
+                ;
         }
 
         task_print_count++;
@@ -165,5 +168,6 @@ void kernel_main()
 
     scheduler_start();
 
-    while (1);
+    while (1)
+        ;
 }
